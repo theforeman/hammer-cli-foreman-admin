@@ -1,5 +1,7 @@
 # Hammer CLI Foreman Admin
 
+**Deprecated:** This plugin has been dropped from the nightly repositories and is no longer actively maintained. The repository will be archived once all Satellite versions shipping it reach end of life.
+
 Plugin for Hammer CLI for administrative tasks on the Foreman and Smart Proxy
 servers. Available sub-commands:
 
